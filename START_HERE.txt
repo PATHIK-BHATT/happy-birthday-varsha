@@ -1,0 +1,79 @@
+🌸 HER GARDEN - QUICK START GUIDE 🌸
+=====================================
+
+✅ YOUR PROJECT IS READY!
+========================
+
+Everything is set up and working. Here's what to do:
+
+📺 VIEW IT LOCALLY (Already Running!)
+======================================
+Your garden is running at: http://localhost:5173
+
+OPEN IN BROWSER:
+- Full reel + code: http://localhost:5173/?reel&code  ← RECOMMENDED!
+- Reel only: http://localhost:5173/?reel
+- Interactive: http://localhost:5173/
+
+Or just double-click: open-local.bat
+
+
+🚀 DEPLOY TO VERCEL (3 Simple Steps)
+====================================
+
+1. Open PowerShell in this folder
+   (Shift + Right-click → "Open PowerShell window here")
+
+2. Login to Vercel:
+   npx vercel login
+
+3. Deploy:
+   npx vercel
+
+That's it! You'll get a live URL! 🎉
+
+
+📁 FILES TO READ
+================
+- PROJECT_SUMMARY.md ← Full project info
+- DEPLOY_NOW.md ← Detailed deployment guide
+- DEPLOYMENT.md ← All deployment options
+
+
+🎨 CUSTOMIZE (Optional)
+=======================
+Want to change "for you" to a name?
+→ Open: src/night/FireflyHearts.jsx
+→ Find: text = 'for you'
+→ Change to: text = 'Sarah' (or any name!)
+
+
+⚡ QUICK COMMANDS
+=================
+npm run dev     → Start local server
+npm run build   → Build for production
+npx vercel      → Deploy to Vercel
+
+
+🌐 PROJECT LOCATION
+===================
+C:\Users\pathi\Downloads\garden
+
+
+💡 WHAT THIS IS
+===============
+A beautiful 3D animated flower garden with:
+- 950 flowers that transform day → night
+- 200,000 blades of grass
+- Fireflies that write "for you" in the air
+- Interactive mode where you can walk around
+
+Built with React, Three.js, and React Three Fiber
+
+
+✨ YOU'RE ALL SET!
+==================
+Local site: http://localhost:5173/?reel&code
+Deploy: npx vercel
+
+Enjoy your garden! 🌸🌸🌸
