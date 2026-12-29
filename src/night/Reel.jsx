@@ -131,7 +131,7 @@ export function ReelOverlay() {
         <div style={{ font: '600 44px/1.08 "Cormorant Garamond"' }}>A bouquet for your birthday?</div>
         <div style={{ font: 'italic 500 30px/1.15 "Cormorant Garamond"', marginTop: 12 }}>I'd rather give you an entire garden,<br />because you deserve more than<br />just a handful of flowers</div>
       </div>
-      <div id="r-wm" style={{ position: 'absolute', bottom: CODE ? 22 : 300, left: 0, right: 0, font: '600 17px Manrope', letterSpacing: 1.5, color: 'rgba(255,255,255,.62)', textShadow: '0 1px 6px rgba(0,0,0,.35)' }}>@arpita_techai</div>
+      <div id="r-wm" style={{ position: 'absolute', bottom: CODE ? 22 : 300, left: 0, right: 0, font: '600 17px Manrope', letterSpacing: 1.5, color: 'rgba(255,255,255,.62)', textShadow: '0 1px 6px rgba(0,0,0,.35)' }}></div>
     </div>
   )
 }

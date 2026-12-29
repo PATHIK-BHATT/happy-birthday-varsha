@@ -6,9 +6,9 @@ A 20-second 3D reel made **entirely with code**: React + Three.js (React Three F
 - Golden hour turns into sunset, then a blue night with stars and a rising moon.
 - 950 real flowers (rose, peony, tulip, ranunculus, marigold, lotus, lavender, mogra) each turn into a **glowing night twin**.
 - 200,000 blades of grass grow in tufts.
-- At the end the **fireflies fly in and write "for you"** in the air, with little glowing hearts.
+- At the end the **fireflies fly in and write "for you Varsha"** in the air, with little glowing hearts.
 
-Made by **[@arpita_techai](https://instagram.com/arpita_techai)**
+**A special birthday gift for Varsha** 🎂🌸
 
 ## Run it (VS Code)
 You need **Node.js 18+** (https://nodejs.org).
