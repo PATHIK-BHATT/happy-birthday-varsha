@@ -1,5 +1,5 @@
 {
-  "name": "happy-birthday-varsha",
+  "name": "varsha-birthday-garden",
   "version": "1.0.0",
   "scripts": {
     "start": "npm install && vite --open",
